@@ -1,20 +1,9 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-14",
   "source": "TMDb popularity ranking (auto-generated)",
   "categories": {
     "anxiety": [
       {
-        "title": "ウォリアー・キッド",
-        "director": "マックG",
-        "year": "2026",
-        "why": "負傷した海軍特殊部隊シールズのジェイクは、自分に自信がなくいじめに悩む甥のマークの指導者になる。軍隊で培った訓練の原則を活かし、ジェイクはハイスクールの入学を控えるマークに「小さな…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/swXcBAyeKxDbx9EZNzpIWdFMXcH.jpg",
-        "link": "https://www.themoviedb.org/movie/1280115?language=ja-JP",
-        "tmdbId": 1280115
-      },
-      {
         "title": "インターステラー",
         "director": "クリストファー・ノーラン",
         "year": "2014",
@@ -26,26 +15,15 @@
         "tmdbId": 157336
       },
       {
-        "title": "Quasimodo, l'âme de Paris",
-        "director": "ジャン＝フランソワ・リシェ",
-        "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
-        "time": "medium",
+        "title": "オッペンハイマー",
+        "director": "クリストファー・ノーラン",
+        "year": "2023",
+        "why": "第2次世界大戦中、才能にあふれた物理学者のロバート・オッペンハイマーは、核開発を急ぐ米政府のマンハッタン計画において、原爆開発プロジェクトの委員長に任命される。しかし、実験で原爆の…",
+        "time": "long",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/23OMujPNisTu0fL23MBwGYiEJLZ.jpg",
-        "link": "https://www.themoviedb.org/movie/1480665?language=ja-JP",
-        "tmdbId": 1480665
-      },
-      {
-        "title": "モスキートボウル",
-        "director": "ピーター・バーグ",
-        "year": "2026",
-        "why": "真珠湾攻撃を受け、大学フットボール界のスター選手4人がアメリカ海兵隊に入隊。やがて彼らは仲間同士の強いきずな、そして戦争がもたらす代償を目の当たりにする。",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-        "link": "https://www.themoviedb.org/movie/1458300?language=ja-JP",
-        "tmdbId": 1458300
+        "cover": "https://image.tmdb.org/t/p/w200/stEuHtfsjd7MYJcVzuAjVyvsXcj.jpg",
+        "link": "https://www.themoviedb.org/movie/872585?language=ja-JP",
+        "tmdbId": 872585
       },
       {
         "title": "ショーシャンクの空に",
@@ -68,21 +46,32 @@
         "cover": "https://image.tmdb.org/t/p/w200/hJ1oIGxEoskl4YfNpQ4AFUO5uub.jpg",
         "link": "https://www.themoviedb.org/movie/238?language=ja-JP",
         "tmdbId": 238
+      },
+      {
+        "title": "ギャラリスト",
+        "director": "キャシー・ヤン",
+        "year": "2026",
+        "why": "TMDbにあらすじの登録がありませんでした。",
+        "time": "short",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+        "link": "https://www.themoviedb.org/movie/1379537?language=ja-JP",
+        "tmdbId": 1379537
+      },
+      {
+        "title": "パラサイト 半地下の家族",
+        "director": "ポン・ジュノ",
+        "year": "2019",
+        "why": "過去に度々事業に失敗、計画性も仕事もないが楽天的な父キム・ギテク。そんな甲斐性なしの夫に強くあたる母チュンスク。大学受験に落ち続け、若さも能力も持て余している息子ギウ。美大を目指す…",
+        "time": "medium",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/xOvSmS1oMZUBUTqNU8slwRIokaZ.jpg",
+        "link": "https://www.themoviedb.org/movie/496243?language=ja-JP",
+        "tmdbId": 496243
       }
     ],
     "sadness": [
       {
-        "title": "ウォリアー・キッド",
-        "director": "マックG",
-        "year": "2026",
-        "why": "負傷した海軍特殊部隊シールズのジェイクは、自分に自信がなくいじめに悩む甥のマークの指導者になる。軍隊で培った訓練の原則を活かし、ジェイクはハイスクールの入学を控えるマークに「小さな…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/swXcBAyeKxDbx9EZNzpIWdFMXcH.jpg",
-        "link": "https://www.themoviedb.org/movie/1280115?language=ja-JP",
-        "tmdbId": 1280115
-      },
-      {
         "title": "インターステラー",
         "director": "クリストファー・ノーラン",
         "year": "2014",
@@ -94,26 +83,15 @@
         "tmdbId": 157336
       },
       {
-        "title": "Quasimodo, l'âme de Paris",
-        "director": "ジャン＝フランソワ・リシェ",
-        "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
-        "time": "medium",
+        "title": "オッペンハイマー",
+        "director": "クリストファー・ノーラン",
+        "year": "2023",
+        "why": "第2次世界大戦中、才能にあふれた物理学者のロバート・オッペンハイマーは、核開発を急ぐ米政府のマンハッタン計画において、原爆開発プロジェクトの委員長に任命される。しかし、実験で原爆の…",
+        "time": "long",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/23OMujPNisTu0fL23MBwGYiEJLZ.jpg",
-        "link": "https://www.themoviedb.org/movie/1480665?language=ja-JP",
-        "tmdbId": 1480665
-      },
-      {
-        "title": "モスキートボウル",
-        "director": "ピーター・バーグ",
-        "year": "2026",
-        "why": "真珠湾攻撃を受け、大学フットボール界のスター選手4人がアメリカ海兵隊に入隊。やがて彼らは仲間同士の強いきずな、そして戦争がもたらす代償を目の当たりにする。",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-        "link": "https://www.themoviedb.org/movie/1458300?language=ja-JP",
-        "tmdbId": 1458300
+        "cover": "https://image.tmdb.org/t/p/w200/stEuHtfsjd7MYJcVzuAjVyvsXcj.jpg",
+        "link": "https://www.themoviedb.org/movie/872585?language=ja-JP",
+        "tmdbId": 872585
       },
       {
         "title": "ショーシャンクの空に",
@@ -136,20 +114,31 @@
         "cover": "https://image.tmdb.org/t/p/w200/hJ1oIGxEoskl4YfNpQ4AFUO5uub.jpg",
         "link": "https://www.themoviedb.org/movie/238?language=ja-JP",
         "tmdbId": 238
+      },
+      {
+        "title": "ギャラリスト",
+        "director": "キャシー・ヤン",
+        "year": "2026",
+        "why": "TMDbにあらすじの登録がありませんでした。",
+        "time": "short",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+        "link": "https://www.themoviedb.org/movie/1379537?language=ja-JP",
+        "tmdbId": 1379537
+      },
+      {
+        "title": "パラサイト 半地下の家族",
+        "director": "ポン・ジュノ",
+        "year": "2019",
+        "why": "過去に度々事業に失敗、計画性も仕事もないが楽天的な父キム・ギテク。そんな甲斐性なしの夫に強くあたる母チュンスク。大学受験に落ち続け、若さも能力も持て余している息子ギウ。美大を目指す…",
+        "time": "medium",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/xOvSmS1oMZUBUTqNU8slwRIokaZ.jpg",
+        "link": "https://www.themoviedb.org/movie/496243?language=ja-JP",
+        "tmdbId": 496243
       }
     ],
     "tired": [
-      {
-        "title": "サンタクロースと魔法の袋",
-        "director": "アダム・シャンクマン",
-        "year": "2026",
-        "why": "はみ出し者のエルフがサンタのシンボルである魔法の赤い袋を腹いせに盗み出し、クリスマスは大ピンチ。１年で最も大事な夜が間近に迫る中、サンタが助けを求めたのは悪い子リストの常連だった泥…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/bPDqLhgrv9FEMEAVALF4lfPKePs.jpg",
-        "link": "https://www.themoviedb.org/movie/1137888?language=ja-JP",
-        "tmdbId": 1137888
-      },
       {
         "title": "ホーム・アローン",
         "director": "クリス・コロンバス",
@@ -162,26 +151,15 @@
         "tmdbId": 771
       },
       {
-        "title": "リリスとシンデレラのおとぎの王国",
-        "director": "Alyce Tzue",
+        "title": "サンタクロースと魔法の袋",
+        "director": "アダム・シャンクマン",
         "year": "2026",
-        "why": "シンデレラの\"意地悪\"な義姉リリスがフェアリーゴッドマザーの杖を盗んで、誰もがよく知るあの物語を根底から覆す! チャーミングで型破りなアクションコメディ。",
+        "why": "はみ出し者のエルフがサンタのシンボルである魔法の赤い袋を腹いせに盗み出し、クリスマスは大ピンチ。１年で最も大事な夜が間近に迫る中、サンタが助けを求めたのは悪い子リストの常連だった泥…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-        "link": "https://www.themoviedb.org/movie/1595124?language=ja-JP",
-        "tmdbId": 1595124
-      },
-      {
-        "title": "ウォリアー・キッド",
-        "director": "マックG",
-        "year": "2026",
-        "why": "負傷した海軍特殊部隊シールズのジェイクは、自分に自信がなくいじめに悩む甥のマークの指導者になる。軍隊で培った訓練の原則を活かし、ジェイクはハイスクールの入学を控えるマークに「小さな…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/swXcBAyeKxDbx9EZNzpIWdFMXcH.jpg",
-        "link": "https://www.themoviedb.org/movie/1280115?language=ja-JP",
-        "tmdbId": 1280115
+        "cover": "https://image.tmdb.org/t/p/w200/bPDqLhgrv9FEMEAVALF4lfPKePs.jpg",
+        "link": "https://www.themoviedb.org/movie/1137888?language=ja-JP",
+        "tmdbId": 1137888
       },
       {
         "title": "インターステラー",
@@ -195,61 +173,15 @@
         "tmdbId": 157336
       },
       {
-        "title": "Quasimodo, l'âme de Paris",
-        "director": "ジャン＝フランソワ・リシェ",
-        "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/23OMujPNisTu0fL23MBwGYiEJLZ.jpg",
-        "link": "https://www.themoviedb.org/movie/1480665?language=ja-JP",
-        "tmdbId": 1480665
-      }
-    ],
-    "loneliness": [
-      {
-        "title": "ウォリアー・キッド",
-        "director": "マックG",
-        "year": "2026",
-        "why": "負傷した海軍特殊部隊シールズのジェイクは、自分に自信がなくいじめに悩む甥のマークの指導者になる。軍隊で培った訓練の原則を活かし、ジェイクはハイスクールの入学を控えるマークに「小さな…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/swXcBAyeKxDbx9EZNzpIWdFMXcH.jpg",
-        "link": "https://www.themoviedb.org/movie/1280115?language=ja-JP",
-        "tmdbId": 1280115
-      },
-      {
-        "title": "インターステラー",
+        "title": "オッペンハイマー",
         "director": "クリストファー・ノーラン",
-        "year": "2014",
-        "why": "近未来の地球では植物の枯死、異常気象により人類は滅亡の危機に立たされていた。元宇宙飛行士クーパーは、義父と15歳の息子トム、10歳の娘マーフとともにトウモロコシ農場を営んでいる。マ…",
+        "year": "2023",
+        "why": "第2次世界大戦中、才能にあふれた物理学者のロバート・オッペンハイマーは、核開発を急ぐ米政府のマンハッタン計画において、原爆開発プロジェクトの委員長に任命される。しかし、実験で原爆の…",
         "time": "long",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/auQjFBfCWSL6DpQhWVCZ6wFtDm6.jpg",
-        "link": "https://www.themoviedb.org/movie/157336?language=ja-JP",
-        "tmdbId": 157336
-      },
-      {
-        "title": "Quasimodo, l'âme de Paris",
-        "director": "ジャン＝フランソワ・リシェ",
-        "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/23OMujPNisTu0fL23MBwGYiEJLZ.jpg",
-        "link": "https://www.themoviedb.org/movie/1480665?language=ja-JP",
-        "tmdbId": 1480665
-      },
-      {
-        "title": "モスキートボウル",
-        "director": "ピーター・バーグ",
-        "year": "2026",
-        "why": "真珠湾攻撃を受け、大学フットボール界のスター選手4人がアメリカ海兵隊に入隊。やがて彼らは仲間同士の強いきずな、そして戦争がもたらす代償を目の当たりにする。",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-        "link": "https://www.themoviedb.org/movie/1458300?language=ja-JP",
-        "tmdbId": 1458300
+        "cover": "https://image.tmdb.org/t/p/w200/stEuHtfsjd7MYJcVzuAjVyvsXcj.jpg",
+        "link": "https://www.themoviedb.org/movie/872585?language=ja-JP",
+        "tmdbId": 872585
       },
       {
         "title": "ショーシャンクの空に",
@@ -272,6 +204,74 @@
         "cover": "https://image.tmdb.org/t/p/w200/hJ1oIGxEoskl4YfNpQ4AFUO5uub.jpg",
         "link": "https://www.themoviedb.org/movie/238?language=ja-JP",
         "tmdbId": 238
+      }
+    ],
+    "loneliness": [
+      {
+        "title": "インターステラー",
+        "director": "クリストファー・ノーラン",
+        "year": "2014",
+        "why": "近未来の地球では植物の枯死、異常気象により人類は滅亡の危機に立たされていた。元宇宙飛行士クーパーは、義父と15歳の息子トム、10歳の娘マーフとともにトウモロコシ農場を営んでいる。マ…",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/auQjFBfCWSL6DpQhWVCZ6wFtDm6.jpg",
+        "link": "https://www.themoviedb.org/movie/157336?language=ja-JP",
+        "tmdbId": 157336
+      },
+      {
+        "title": "オッペンハイマー",
+        "director": "クリストファー・ノーラン",
+        "year": "2023",
+        "why": "第2次世界大戦中、才能にあふれた物理学者のロバート・オッペンハイマーは、核開発を急ぐ米政府のマンハッタン計画において、原爆開発プロジェクトの委員長に任命される。しかし、実験で原爆の…",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/stEuHtfsjd7MYJcVzuAjVyvsXcj.jpg",
+        "link": "https://www.themoviedb.org/movie/872585?language=ja-JP",
+        "tmdbId": 872585
+      },
+      {
+        "title": "ショーシャンクの空に",
+        "director": "Frank Darabont",
+        "year": "1994",
+        "why": "妻とその愛人を射殺したかどでショーシャンク刑務所送りとなった銀行家アンディ。初めは戸惑っていたが、やがて彼は自ら持つ不思議な魅力ですさんだ受刑者達の心を掴んでゆく。そして20年の歳…",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/xQY1yhixcSSfKRhdlhzwN8Mra6q.jpg",
+        "link": "https://www.themoviedb.org/movie/278?language=ja-JP",
+        "tmdbId": 278
+      },
+      {
+        "title": "ゴッドファーザー",
+        "director": "フランシス・フォード・コッポラ",
+        "year": "1972",
+        "why": "シシリーからアメリカに移住し、一代で財を成したドン・コルレオーネ。三男のマイケルはひとり堅気な人生を送ろうとしていたが、敵対するファミリーにドンが襲われ重傷を負った時、彼は報復を決…",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/hJ1oIGxEoskl4YfNpQ4AFUO5uub.jpg",
+        "link": "https://www.themoviedb.org/movie/238?language=ja-JP",
+        "tmdbId": 238
+      },
+      {
+        "title": "ギャラリスト",
+        "director": "キャシー・ヤン",
+        "year": "2026",
+        "why": "TMDbにあらすじの登録がありませんでした。",
+        "time": "short",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+        "link": "https://www.themoviedb.org/movie/1379537?language=ja-JP",
+        "tmdbId": 1379537
+      },
+      {
+        "title": "パラサイト 半地下の家族",
+        "director": "ポン・ジュノ",
+        "year": "2019",
+        "why": "過去に度々事業に失敗、計画性も仕事もないが楽天的な父キム・ギテク。そんな甲斐性なしの夫に強くあたる母チュンスク。大学受験に落ち続け、若さも能力も持て余している息子ギウ。美大を目指す…",
+        "time": "medium",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/xOvSmS1oMZUBUTqNU8slwRIokaZ.jpg",
+        "link": "https://www.themoviedb.org/movie/496243?language=ja-JP",
+        "tmdbId": 496243
       }
     ],
     "anger": [
@@ -287,26 +287,15 @@
         "tmdbId": 1400940
       },
       {
-        "title": "クジラに落ちた男",
-        "director": "ブライアン・ダッフィールド",
+        "title": "銀行強盗：完全マニュアル",
+        "director": "デヴィッド・リーチ",
         "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
+        "why": "SNSを巧みに操る銀行強盗グループは、大胆な犯行の様子をライブ配信していた。しかし、ネット上で拡散され有名になったことで、彼らはベテランFBI捜査官と天才ソフトウェア・エンジニアと…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/q4z5EiiOwYWUDkkPMAmFVjqWnBa.jpg",
-        "link": "https://www.themoviedb.org/movie/1255833?language=ja-JP",
-        "tmdbId": 1255833
-      },
-      {
-        "title": "ハート・オブ・ビースト",
-        "director": "デヴィッド・エアー",
-        "year": "2026",
-        "why": "アラスカ上空を飛行中、不意のアクシデントにより“魔の領域（ハート・オブ・ビースト）”と呼ばれる奥地に不時着した、退役兵のジェームズと元偵察犬で義足のオーディン。立ちはだかる大自然を…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/mGmnmCtodvzhpnMFQoZkeGDDVjU.jpg",
-        "link": "https://www.themoviedb.org/movie/1263337?language=ja-JP",
-        "tmdbId": 1263337
+        "cover": "https://image.tmdb.org/t/p/w200/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+        "link": "https://www.themoviedb.org/movie/1437511?language=ja-JP",
+        "tmdbId": 1437511
       },
       {
         "title": "ウォー・オブ・ザ・ワールド",
@@ -320,151 +309,26 @@
         "tmdbId": 755898
       },
       {
-        "title": "オブセッション 災愛",
-        "director": "Curry Barker",
+        "title": "クジラに落ちた男",
+        "director": "ブライアン・ダッフィールド",
         "year": "2026",
-        "why": "主人公は孤独で内向的な青年ベア（マイケル・ジョンストン）。想いを寄せる女性ニッキー（インディ・ナヴァレッティ）との距離を縮めたい一心で、“願いを叶える”という不気味なまじない「ワン…",
+        "why": "17歳の青年ジェイは、ダイビングの師である亡き父の遺骨を探しに海へ潜るが、巨大なマッコウクジラに呑み込まれてしまう。酸素が尽きるまでの1時間というタイムリミットの中、ジェイは父から…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/vJIRyV24YoZcF79EdmddbX6MlQP.jpg",
-        "link": "https://www.themoviedb.org/movie/1339713?language=ja-JP",
-        "tmdbId": 1339713
+        "cover": "https://image.tmdb.org/t/p/w200/q4z5EiiOwYWUDkkPMAmFVjqWnBa.jpg",
+        "link": "https://www.themoviedb.org/movie/1255833?language=ja-JP",
+        "tmdbId": 1255833
       },
       {
-        "title": "ダークナイト",
+        "title": "インセプション",
         "director": "クリストファー・ノーラン",
-        "year": "2008",
-        "why": "悪のはびこるゴッサム・シティーを舞台に、ジム警部補やハービー・デント地方検事の協力のもと、バットマンは街で起こる犯罪撲滅の成果を上げつつあった。だが、ジョーカーと名乗る謎の犯罪者の…",
+        "year": "2010",
+        "why": "他人の夢に潜入してアイデアを盗み出す企業スパイのコブは国際指名手配犯であるが、それと同時に妻モルを殺した容疑もかけられていた。そんな彼に日本人男性サイトーからある依頼が。それはこれ…",
         "time": "long",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/nftQJb9550PtYFXhmTs7XiN0QhR.jpg",
-        "link": "https://www.themoviedb.org/movie/155?language=ja-JP",
-        "tmdbId": 155
-      }
-    ],
-    "stagnation": [
-      {
-        "title": "ウォリアー・キッド",
-        "director": "マックG",
-        "year": "2026",
-        "why": "負傷した海軍特殊部隊シールズのジェイクは、自分に自信がなくいじめに悩む甥のマークの指導者になる。軍隊で培った訓練の原則を活かし、ジェイクはハイスクールの入学を控えるマークに「小さな…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/swXcBAyeKxDbx9EZNzpIWdFMXcH.jpg",
-        "link": "https://www.themoviedb.org/movie/1280115?language=ja-JP",
-        "tmdbId": 1280115
-      },
-      {
-        "title": "インターステラー",
-        "director": "クリストファー・ノーラン",
-        "year": "2014",
-        "why": "近未来の地球では植物の枯死、異常気象により人類は滅亡の危機に立たされていた。元宇宙飛行士クーパーは、義父と15歳の息子トム、10歳の娘マーフとともにトウモロコシ農場を営んでいる。マ…",
-        "time": "long",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/auQjFBfCWSL6DpQhWVCZ6wFtDm6.jpg",
-        "link": "https://www.themoviedb.org/movie/157336?language=ja-JP",
-        "tmdbId": 157336
-      },
-      {
-        "title": "Quasimodo, l'âme de Paris",
-        "director": "ジャン＝フランソワ・リシェ",
-        "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/23OMujPNisTu0fL23MBwGYiEJLZ.jpg",
-        "link": "https://www.themoviedb.org/movie/1480665?language=ja-JP",
-        "tmdbId": 1480665
-      },
-      {
-        "title": "モスキートボウル",
-        "director": "ピーター・バーグ",
-        "year": "2026",
-        "why": "真珠湾攻撃を受け、大学フットボール界のスター選手4人がアメリカ海兵隊に入隊。やがて彼らは仲間同士の強いきずな、そして戦争がもたらす代償を目の当たりにする。",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-        "link": "https://www.themoviedb.org/movie/1458300?language=ja-JP",
-        "tmdbId": 1458300
-      },
-      {
-        "title": "ミート・ザ・ペアレンツ フィアンセの襲来",
-        "director": "John Hamburg",
-        "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-        "link": "https://www.themoviedb.org/movie/1400336?language=ja-JP",
-        "tmdbId": 1400336
-      },
-      {
-        "title": "ショーシャンクの空に",
-        "director": "Frank Darabont",
-        "year": "1994",
-        "why": "妻とその愛人を射殺したかどでショーシャンク刑務所送りとなった銀行家アンディ。初めは戸惑っていたが、やがて彼は自ら持つ不思議な魅力ですさんだ受刑者達の心を掴んでゆく。そして20年の歳…",
-        "time": "long",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/xQY1yhixcSSfKRhdlhzwN8Mra6q.jpg",
-        "link": "https://www.themoviedb.org/movie/278?language=ja-JP",
-        "tmdbId": 278
-      }
-    ],
-    "adventure": [
-      {
-        "title": "ハンガー・ゲーム：サンライズ・オブ・リーピング",
-        "director": "フランシス・ローレンス",
-        "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
-        "time": "long",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-        "link": "https://www.themoviedb.org/movie/1300968?language=ja-JP",
-        "tmdbId": 1300968
-      },
-      {
-        "title": "スパイダーマン：ブランド・ニュー・デイ",
-        "director": "デスティン・ダニエル・クレットン",
-        "year": "2026",
-        "why": "愛する人たちを守るために、彼らの記憶から自らの存在を消すという決断をした『スパイダーマン：ノー・ウェイ・ホーム』の出来事から４年。大人になったピーター・パーカーはスパイダーマンとし…",
-        "time": "long",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/hvbs76wGMZYqJSvaRps5jDzHUhN.jpg",
-        "link": "https://www.themoviedb.org/movie/969681?language=ja-JP",
-        "tmdbId": 969681
-      },
-      {
-        "title": "サンタクロースと魔法の袋",
-        "director": "アダム・シャンクマン",
-        "year": "2026",
-        "why": "はみ出し者のエルフがサンタのシンボルである魔法の赤い袋を腹いせに盗み出し、クリスマスは大ピンチ。１年で最も大事な夜が間近に迫る中、サンタが助けを求めたのは悪い子リストの常連だった泥…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/bPDqLhgrv9FEMEAVALF4lfPKePs.jpg",
-        "link": "https://www.themoviedb.org/movie/1137888?language=ja-JP",
-        "tmdbId": 1137888
-      },
-      {
-        "title": "オデュッセイア",
-        "director": "クリストファー・ノーラン",
-        "year": "2026",
-        "why": "トロイア戦争の終結後、イタケーの伝説的な王オデュッセウスは、故郷への長く危険に満ちた帰還の旅に出る。その航海の途上、彼は神々の気まぐれや神話の怪物たち、そして自身の知略と人間性の双…",
-        "time": "long",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/oe40oI7aulGLkoNDEZWxyeIQGZq.jpg",
-        "link": "https://www.themoviedb.org/movie/1368337?language=ja-JP",
-        "tmdbId": 1368337
-      },
-      {
-        "title": "ストリートファイター／ザ・ムービー",
-        "director": "キタオ・サクライ",
-        "year": "2026",
-        "why": "舞台は1993年。かつて、共に天才格闘家として名を馳せ、兄弟のような存在であったリュウとケン。ある理由により疎遠になった二人のもとに、謎の女性格闘家・春麗が現れ、“ワールドウォリア…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/1JBlbyXionXPRaqW1UQw7eKkxNP.jpg",
-        "link": "https://www.themoviedb.org/movie/1153576?language=ja-JP",
-        "tmdbId": 1153576
+        "cover": "https://image.tmdb.org/t/p/w200/qzb0slJerd5bQgJxteJ5oAmfp09.jpg",
+        "link": "https://www.themoviedb.org/movie/27205?language=ja-JP",
+        "tmdbId": 27205
       },
       {
         "title": "ハート・オブ・ビースト",
@@ -478,7 +342,130 @@
         "tmdbId": 1263337
       }
     ],
-    "calm": [
+    "stagnation": [
+      {
+        "title": "インターステラー",
+        "director": "クリストファー・ノーラン",
+        "year": "2014",
+        "why": "近未来の地球では植物の枯死、異常気象により人類は滅亡の危機に立たされていた。元宇宙飛行士クーパーは、義父と15歳の息子トム、10歳の娘マーフとともにトウモロコシ農場を営んでいる。マ…",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/auQjFBfCWSL6DpQhWVCZ6wFtDm6.jpg",
+        "link": "https://www.themoviedb.org/movie/157336?language=ja-JP",
+        "tmdbId": 157336
+      },
+      {
+        "title": "オッペンハイマー",
+        "director": "クリストファー・ノーラン",
+        "year": "2023",
+        "why": "第2次世界大戦中、才能にあふれた物理学者のロバート・オッペンハイマーは、核開発を急ぐ米政府のマンハッタン計画において、原爆開発プロジェクトの委員長に任命される。しかし、実験で原爆の…",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/stEuHtfsjd7MYJcVzuAjVyvsXcj.jpg",
+        "link": "https://www.themoviedb.org/movie/872585?language=ja-JP",
+        "tmdbId": 872585
+      },
+      {
+        "title": "ショーシャンクの空に",
+        "director": "Frank Darabont",
+        "year": "1994",
+        "why": "妻とその愛人を射殺したかどでショーシャンク刑務所送りとなった銀行家アンディ。初めは戸惑っていたが、やがて彼は自ら持つ不思議な魅力ですさんだ受刑者達の心を掴んでゆく。そして20年の歳…",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/xQY1yhixcSSfKRhdlhzwN8Mra6q.jpg",
+        "link": "https://www.themoviedb.org/movie/278?language=ja-JP",
+        "tmdbId": 278
+      },
+      {
+        "title": "ゴッドファーザー",
+        "director": "フランシス・フォード・コッポラ",
+        "year": "1972",
+        "why": "シシリーからアメリカに移住し、一代で財を成したドン・コルレオーネ。三男のマイケルはひとり堅気な人生を送ろうとしていたが、敵対するファミリーにドンが襲われ重傷を負った時、彼は報復を決…",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/hJ1oIGxEoskl4YfNpQ4AFUO5uub.jpg",
+        "link": "https://www.themoviedb.org/movie/238?language=ja-JP",
+        "tmdbId": 238
+      },
+      {
+        "title": "ギャラリスト",
+        "director": "キャシー・ヤン",
+        "year": "2026",
+        "why": "TMDbにあらすじの登録がありませんでした。",
+        "time": "short",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+        "link": "https://www.themoviedb.org/movie/1379537?language=ja-JP",
+        "tmdbId": 1379537
+      },
+      {
+        "title": "パラサイト 半地下の家族",
+        "director": "ポン・ジュノ",
+        "year": "2019",
+        "why": "過去に度々事業に失敗、計画性も仕事もないが楽天的な父キム・ギテク。そんな甲斐性なしの夫に強くあたる母チュンスク。大学受験に落ち続け、若さも能力も持て余している息子ギウ。美大を目指す…",
+        "time": "medium",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/xOvSmS1oMZUBUTqNU8slwRIokaZ.jpg",
+        "link": "https://www.themoviedb.org/movie/496243?language=ja-JP",
+        "tmdbId": 496243
+      }
+    ],
+    "adventure": [
+      {
+        "title": "オデュッセイア",
+        "director": "クリストファー・ノーラン",
+        "year": "2026",
+        "why": "トロイア戦争の終結後、イタケーの伝説的な王オデュッセウスは、故郷への長く危険に満ちた帰還の旅に出る。その航海の途上、彼は神々の気まぐれや神話の怪物たち、そして自身の知略と人間性の双…",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/oe40oI7aulGLkoNDEZWxyeIQGZq.jpg",
+        "link": "https://www.themoviedb.org/movie/1368337?language=ja-JP",
+        "tmdbId": 1368337
+      },
+      {
+        "title": "スパイダーマン：ブランド・ニュー・デイ",
+        "director": "デスティン・ダニエル・クレットン",
+        "year": "2026",
+        "why": "愛する人たちを守るために、彼らの記憶から自らの存在を消すという決断をした『スパイダーマン：ノー・ウェイ・ホーム』の出来事から４年。大人になったピーター・パーカーはスパイダーマンとし…",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/hvbs76wGMZYqJSvaRps5jDzHUhN.jpg",
+        "link": "https://www.themoviedb.org/movie/969681?language=ja-JP",
+        "tmdbId": 969681
+      },
+      {
+        "title": "ハンガー・ゲーム：サンライズ・オブ・リーピング",
+        "director": "フランシス・ローレンス",
+        "year": "2026",
+        "why": "TMDbにあらすじの登録がありませんでした。",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+        "link": "https://www.themoviedb.org/movie/1300968?language=ja-JP",
+        "tmdbId": 1300968
+      },
+      {
+        "title": "銀行強盗：完全マニュアル",
+        "director": "デヴィッド・リーチ",
+        "year": "2026",
+        "why": "SNSを巧みに操る銀行強盗グループは、大胆な犯行の様子をライブ配信していた。しかし、ネット上で拡散され有名になったことで、彼らはベテランFBI捜査官と天才ソフトウェア・エンジニアと…",
+        "time": "medium",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+        "link": "https://www.themoviedb.org/movie/1437511?language=ja-JP",
+        "tmdbId": 1437511
+      },
+      {
+        "title": "Wildwood",
+        "director": "トラヴィス・ナイト",
+        "year": "2026",
+        "why": "TMDbにあらすじの登録がありませんでした。",
+        "time": "medium",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+        "link": "https://www.themoviedb.org/movie/791523?language=ja-JP",
+        "tmdbId": 791523
+      },
       {
         "title": "サンタクロースと魔法の袋",
         "director": "アダム・シャンクマン",
@@ -489,7 +476,9 @@
         "cover": "https://image.tmdb.org/t/p/w200/bPDqLhgrv9FEMEAVALF4lfPKePs.jpg",
         "link": "https://www.themoviedb.org/movie/1137888?language=ja-JP",
         "tmdbId": 1137888
-      },
+      }
+    ],
+    "calm": [
       {
         "title": "ホーム・アローン",
         "director": "クリス・コロンバス",
@@ -502,26 +491,15 @@
         "tmdbId": 771
       },
       {
-        "title": "リリスとシンデレラのおとぎの王国",
-        "director": "Alyce Tzue",
+        "title": "サンタクロースと魔法の袋",
+        "director": "アダム・シャンクマン",
         "year": "2026",
-        "why": "シンデレラの\"意地悪\"な義姉リリスがフェアリーゴッドマザーの杖を盗んで、誰もがよく知るあの物語を根底から覆す! チャーミングで型破りなアクションコメディ。",
+        "why": "はみ出し者のエルフがサンタのシンボルである魔法の赤い袋を腹いせに盗み出し、クリスマスは大ピンチ。１年で最も大事な夜が間近に迫る中、サンタが助けを求めたのは悪い子リストの常連だった泥…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-        "link": "https://www.themoviedb.org/movie/1595124?language=ja-JP",
-        "tmdbId": 1595124
-      },
-      {
-        "title": "ウォリアー・キッド",
-        "director": "マックG",
-        "year": "2026",
-        "why": "負傷した海軍特殊部隊シールズのジェイクは、自分に自信がなくいじめに悩む甥のマークの指導者になる。軍隊で培った訓練の原則を活かし、ジェイクはハイスクールの入学を控えるマークに「小さな…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/swXcBAyeKxDbx9EZNzpIWdFMXcH.jpg",
-        "link": "https://www.themoviedb.org/movie/1280115?language=ja-JP",
-        "tmdbId": 1280115
+        "cover": "https://image.tmdb.org/t/p/w200/bPDqLhgrv9FEMEAVALF4lfPKePs.jpg",
+        "link": "https://www.themoviedb.org/movie/1137888?language=ja-JP",
+        "tmdbId": 1137888
       },
       {
         "title": "インターステラー",
@@ -535,18 +513,73 @@
         "tmdbId": 157336
       },
       {
-        "title": "Quasimodo, l'âme de Paris",
-        "director": "ジャン＝フランソワ・リシェ",
-        "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
-        "time": "medium",
+        "title": "オッペンハイマー",
+        "director": "クリストファー・ノーラン",
+        "year": "2023",
+        "why": "第2次世界大戦中、才能にあふれた物理学者のロバート・オッペンハイマーは、核開発を急ぐ米政府のマンハッタン計画において、原爆開発プロジェクトの委員長に任命される。しかし、実験で原爆の…",
+        "time": "long",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/23OMujPNisTu0fL23MBwGYiEJLZ.jpg",
-        "link": "https://www.themoviedb.org/movie/1480665?language=ja-JP",
-        "tmdbId": 1480665
+        "cover": "https://image.tmdb.org/t/p/w200/stEuHtfsjd7MYJcVzuAjVyvsXcj.jpg",
+        "link": "https://www.themoviedb.org/movie/872585?language=ja-JP",
+        "tmdbId": 872585
+      },
+      {
+        "title": "ショーシャンクの空に",
+        "director": "Frank Darabont",
+        "year": "1994",
+        "why": "妻とその愛人を射殺したかどでショーシャンク刑務所送りとなった銀行家アンディ。初めは戸惑っていたが、やがて彼は自ら持つ不思議な魅力ですさんだ受刑者達の心を掴んでゆく。そして20年の歳…",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/xQY1yhixcSSfKRhdlhzwN8Mra6q.jpg",
+        "link": "https://www.themoviedb.org/movie/278?language=ja-JP",
+        "tmdbId": 278
+      },
+      {
+        "title": "ゴッドファーザー",
+        "director": "フランシス・フォード・コッポラ",
+        "year": "1972",
+        "why": "シシリーからアメリカに移住し、一代で財を成したドン・コルレオーネ。三男のマイケルはひとり堅気な人生を送ろうとしていたが、敵対するファミリーにドンが襲われ重傷を負った時、彼は報復を決…",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/hJ1oIGxEoskl4YfNpQ4AFUO5uub.jpg",
+        "link": "https://www.themoviedb.org/movie/238?language=ja-JP",
+        "tmdbId": 238
       }
     ],
     "confusion": [
+      {
+        "title": "インターステラー",
+        "director": "クリストファー・ノーラン",
+        "year": "2014",
+        "why": "近未来の地球では植物の枯死、異常気象により人類は滅亡の危機に立たされていた。元宇宙飛行士クーパーは、義父と15歳の息子トム、10歳の娘マーフとともにトウモロコシ農場を営んでいる。マ…",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/auQjFBfCWSL6DpQhWVCZ6wFtDm6.jpg",
+        "link": "https://www.themoviedb.org/movie/157336?language=ja-JP",
+        "tmdbId": 157336
+      },
+      {
+        "title": "オッペンハイマー",
+        "director": "クリストファー・ノーラン",
+        "year": "2023",
+        "why": "第2次世界大戦中、才能にあふれた物理学者のロバート・オッペンハイマーは、核開発を急ぐ米政府のマンハッタン計画において、原爆開発プロジェクトの委員長に任命される。しかし、実験で原爆の…",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/stEuHtfsjd7MYJcVzuAjVyvsXcj.jpg",
+        "link": "https://www.themoviedb.org/movie/872585?language=ja-JP",
+        "tmdbId": 872585
+      },
+      {
+        "title": "ショーシャンクの空に",
+        "director": "Frank Darabont",
+        "year": "1994",
+        "why": "妻とその愛人を射殺したかどでショーシャンク刑務所送りとなった銀行家アンディ。初めは戸惑っていたが、やがて彼は自ら持つ不思議な魅力ですさんだ受刑者達の心を掴んでゆく。そして20年の歳…",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/xQY1yhixcSSfKRhdlhzwN8Mra6q.jpg",
+        "link": "https://www.themoviedb.org/movie/278?language=ja-JP",
+        "tmdbId": 278
+      },
       {
         "title": "HOPE／ホープ",
         "director": "ナ・ホンジン",
@@ -559,15 +592,50 @@
         "tmdbId": 1058424
       },
       {
-        "title": "ウォリアー・キッド",
-        "director": "マックG",
+        "title": "ゴッドファーザー",
+        "director": "フランシス・フォード・コッポラ",
+        "year": "1972",
+        "why": "シシリーからアメリカに移住し、一代で財を成したドン・コルレオーネ。三男のマイケルはひとり堅気な人生を送ろうとしていたが、敵対するファミリーにドンが襲われ重傷を負った時、彼は報復を決…",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/hJ1oIGxEoskl4YfNpQ4AFUO5uub.jpg",
+        "link": "https://www.themoviedb.org/movie/238?language=ja-JP",
+        "tmdbId": 238
+      },
+      {
+        "title": "ギャラリスト",
+        "director": "キャシー・ヤン",
         "year": "2026",
-        "why": "負傷した海軍特殊部隊シールズのジェイクは、自分に自信がなくいじめに悩む甥のマークの指導者になる。軍隊で培った訓練の原則を活かし、ジェイクはハイスクールの入学を控えるマークに「小さな…",
+        "why": "TMDbにあらすじの登録がありませんでした。",
+        "time": "short",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+        "link": "https://www.themoviedb.org/movie/1379537?language=ja-JP",
+        "tmdbId": 1379537
+      }
+    ],
+    "gratitude": [
+      {
+        "title": "ホーム・アローン",
+        "director": "クリス・コロンバス",
+        "year": "1990",
+        "why": "クリスマス休暇をパリで過ごそうと計画する、ある家族の親戚を含む15人。無事出発したと思った矢先、ママは飛行機の中で重大な忘れ物に気付く。なんと8歳の息子ケビンを家に置き忘れてしまっ…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/swXcBAyeKxDbx9EZNzpIWdFMXcH.jpg",
-        "link": "https://www.themoviedb.org/movie/1280115?language=ja-JP",
-        "tmdbId": 1280115
+        "cover": "https://image.tmdb.org/t/p/w200/AoKSltQdb6DKwUFfP4rIVTU6G0N.jpg",
+        "link": "https://www.themoviedb.org/movie/771?language=ja-JP",
+        "tmdbId": 771
+      },
+      {
+        "title": "サンタクロースと魔法の袋",
+        "director": "アダム・シャンクマン",
+        "year": "2026",
+        "why": "はみ出し者のエルフがサンタのシンボルである魔法の赤い袋を腹いせに盗み出し、クリスマスは大ピンチ。１年で最も大事な夜が間近に迫る中、サンタが助けを求めたのは悪い子リストの常連だった泥…",
+        "time": "medium",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/bPDqLhgrv9FEMEAVALF4lfPKePs.jpg",
+        "link": "https://www.themoviedb.org/movie/1137888?language=ja-JP",
+        "tmdbId": 1137888
       },
       {
         "title": "インターステラー",
@@ -581,26 +649,15 @@
         "tmdbId": 157336
       },
       {
-        "title": "Quasimodo, l'âme de Paris",
-        "director": "ジャン＝フランソワ・リシェ",
-        "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
-        "time": "medium",
+        "title": "オッペンハイマー",
+        "director": "クリストファー・ノーラン",
+        "year": "2023",
+        "why": "第2次世界大戦中、才能にあふれた物理学者のロバート・オッペンハイマーは、核開発を急ぐ米政府のマンハッタン計画において、原爆開発プロジェクトの委員長に任命される。しかし、実験で原爆の…",
+        "time": "long",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/23OMujPNisTu0fL23MBwGYiEJLZ.jpg",
-        "link": "https://www.themoviedb.org/movie/1480665?language=ja-JP",
-        "tmdbId": 1480665
-      },
-      {
-        "title": "モスキートボウル",
-        "director": "ピーター・バーグ",
-        "year": "2026",
-        "why": "真珠湾攻撃を受け、大学フットボール界のスター選手4人がアメリカ海兵隊に入隊。やがて彼らは仲間同士の強いきずな、そして戦争がもたらす代償を目の当たりにする。",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-        "link": "https://www.themoviedb.org/movie/1458300?language=ja-JP",
-        "tmdbId": 1458300
+        "cover": "https://image.tmdb.org/t/p/w200/stEuHtfsjd7MYJcVzuAjVyvsXcj.jpg",
+        "link": "https://www.themoviedb.org/movie/872585?language=ja-JP",
+        "tmdbId": 872585
       },
       {
         "title": "ショーシャンクの空に",
@@ -612,89 +669,21 @@
         "cover": "https://image.tmdb.org/t/p/w200/xQY1yhixcSSfKRhdlhzwN8Mra6q.jpg",
         "link": "https://www.themoviedb.org/movie/278?language=ja-JP",
         "tmdbId": 278
-      }
-    ],
-    "gratitude": [
-      {
-        "title": "サンタクロースと魔法の袋",
-        "director": "アダム・シャンクマン",
-        "year": "2026",
-        "why": "はみ出し者のエルフがサンタのシンボルである魔法の赤い袋を腹いせに盗み出し、クリスマスは大ピンチ。１年で最も大事な夜が間近に迫る中、サンタが助けを求めたのは悪い子リストの常連だった泥…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/bPDqLhgrv9FEMEAVALF4lfPKePs.jpg",
-        "link": "https://www.themoviedb.org/movie/1137888?language=ja-JP",
-        "tmdbId": 1137888
       },
       {
-        "title": "ホーム・アローン",
-        "director": "クリス・コロンバス",
-        "year": "1990",
-        "why": "クリスマス休暇をパリで過ごそうと計画する、ある家族の親戚を含む15人。無事出発したと思った矢先、ママは飛行機の中で重大な忘れ物に気付く。なんと8歳の息子ケビンを家に置き忘れてしまっ…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/AoKSltQdb6DKwUFfP4rIVTU6G0N.jpg",
-        "link": "https://www.themoviedb.org/movie/771?language=ja-JP",
-        "tmdbId": 771
-      },
-      {
-        "title": "リリスとシンデレラのおとぎの王国",
-        "director": "Alyce Tzue",
-        "year": "2026",
-        "why": "シンデレラの\"意地悪\"な義姉リリスがフェアリーゴッドマザーの杖を盗んで、誰もがよく知るあの物語を根底から覆す! チャーミングで型破りなアクションコメディ。",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-        "link": "https://www.themoviedb.org/movie/1595124?language=ja-JP",
-        "tmdbId": 1595124
-      },
-      {
-        "title": "ウォリアー・キッド",
-        "director": "マックG",
-        "year": "2026",
-        "why": "負傷した海軍特殊部隊シールズのジェイクは、自分に自信がなくいじめに悩む甥のマークの指導者になる。軍隊で培った訓練の原則を活かし、ジェイクはハイスクールの入学を控えるマークに「小さな…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/swXcBAyeKxDbx9EZNzpIWdFMXcH.jpg",
-        "link": "https://www.themoviedb.org/movie/1280115?language=ja-JP",
-        "tmdbId": 1280115
-      },
-      {
-        "title": "インターステラー",
-        "director": "クリストファー・ノーラン",
-        "year": "2014",
-        "why": "近未来の地球では植物の枯死、異常気象により人類は滅亡の危機に立たされていた。元宇宙飛行士クーパーは、義父と15歳の息子トム、10歳の娘マーフとともにトウモロコシ農場を営んでいる。マ…",
+        "title": "ゴッドファーザー",
+        "director": "フランシス・フォード・コッポラ",
+        "year": "1972",
+        "why": "シシリーからアメリカに移住し、一代で財を成したドン・コルレオーネ。三男のマイケルはひとり堅気な人生を送ろうとしていたが、敵対するファミリーにドンが襲われ重傷を負った時、彼は報復を決…",
         "time": "long",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/auQjFBfCWSL6DpQhWVCZ6wFtDm6.jpg",
-        "link": "https://www.themoviedb.org/movie/157336?language=ja-JP",
-        "tmdbId": 157336
-      },
-      {
-        "title": "Quasimodo, l'âme de Paris",
-        "director": "ジャン＝フランソワ・リシェ",
-        "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/23OMujPNisTu0fL23MBwGYiEJLZ.jpg",
-        "link": "https://www.themoviedb.org/movie/1480665?language=ja-JP",
-        "tmdbId": 1480665
+        "cover": "https://image.tmdb.org/t/p/w200/hJ1oIGxEoskl4YfNpQ4AFUO5uub.jpg",
+        "link": "https://www.themoviedb.org/movie/238?language=ja-JP",
+        "tmdbId": 238
       }
     ],
     "joy": [
       {
-        "title": "サンタクロースと魔法の袋",
-        "director": "アダム・シャンクマン",
-        "year": "2026",
-        "why": "はみ出し者のエルフがサンタのシンボルである魔法の赤い袋を腹いせに盗み出し、クリスマスは大ピンチ。１年で最も大事な夜が間近に迫る中、サンタが助けを求めたのは悪い子リストの常連だった泥…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/bPDqLhgrv9FEMEAVALF4lfPKePs.jpg",
-        "link": "https://www.themoviedb.org/movie/1137888?language=ja-JP",
-        "tmdbId": 1137888
-      },
-      {
         "title": "ホーム・アローン",
         "director": "クリス・コロンバス",
         "year": "1990",
@@ -706,63 +695,63 @@
         "tmdbId": 771
       },
       {
-        "title": "リリスとシンデレラのおとぎの王国",
-        "director": "Alyce Tzue",
+        "title": "サンタクロースと魔法の袋",
+        "director": "アダム・シャンクマン",
         "year": "2026",
-        "why": "シンデレラの\"意地悪\"な義姉リリスがフェアリーゴッドマザーの杖を盗んで、誰もがよく知るあの物語を根底から覆す! チャーミングで型破りなアクションコメディ。",
+        "why": "はみ出し者のエルフがサンタのシンボルである魔法の赤い袋を腹いせに盗み出し、クリスマスは大ピンチ。１年で最も大事な夜が間近に迫る中、サンタが助けを求めたのは悪い子リストの常連だった泥…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-        "link": "https://www.themoviedb.org/movie/1595124?language=ja-JP",
-        "tmdbId": 1595124
+        "cover": "https://image.tmdb.org/t/p/w200/bPDqLhgrv9FEMEAVALF4lfPKePs.jpg",
+        "link": "https://www.themoviedb.org/movie/1137888?language=ja-JP",
+        "tmdbId": 1137888
       },
       {
-        "title": "ミート・ザ・ペアレンツ フィアンセの襲来",
-        "director": "John Hamburg",
+        "title": "プロジェクト・ヘイル・メアリー",
+        "director": "フィル・ロード",
         "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
-        "time": "medium",
+        "why": "未知の原因によって太陽エネルギーが奪われる異常事態が発生。このままでは地球の気温は低下し、全生命は滅亡する。 この絶望的な危機を救う鍵が、11.9光年先の宇宙にあると突き止めた人類…",
+        "time": "long",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-        "link": "https://www.themoviedb.org/movie/1400336?language=ja-JP",
-        "tmdbId": 1400336
+        "cover": "https://image.tmdb.org/t/p/w200/laVssxUceGPReVeLM6GVVDwXBF3.jpg",
+        "link": "https://www.themoviedb.org/movie/687163?language=ja-JP",
+        "tmdbId": 687163
       },
       {
-        "title": "ガーディングスター",
-        "director": "エリザベス・アレン・ローゼンバウム",
+        "title": "ビリーと魔法のはじまり",
+        "director": "ジェイソン・ハンド",
         "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
+        "why": "ディズニー長編アニメーション作品としては初となる、ディズニーヒロイン史上初の“現代の女子高校生”が主人公の＜ビリー＞による全く新しい魔法の物語。 型破りな性格で学校でも周囲になじめ…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
-        "link": "https://www.themoviedb.org/movie/1551025?language=ja-JP",
-        "tmdbId": 1551025
+        "cover": "https://image.tmdb.org/t/p/w200/5PiV9NozyoHQEfedlic1qIeXiMH.jpg",
+        "link": "https://www.themoviedb.org/movie/1538497?language=ja-JP",
+        "tmdbId": 1538497
       },
       {
-        "title": "クリスマス・キャロル／3人のゴーストたち",
-        "director": "タイ・ウェスト",
-        "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
+        "title": "千と千尋の神隠し",
+        "director": "宮崎駿",
+        "year": "2001",
+        "why": "両親と共に引越し先の新しい家へ向かう10歳の少女、千尋。しかし彼女はこれから始まる新しい生活に大きな不安を感じていた。やがて千尋たちの乗る車はいつの間にか“不思議の町”へと迷い込ん…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/zy5CBj2ZHOqPWCW124oE4a74dZE.jpg",
-        "link": "https://www.themoviedb.org/movie/1567605?language=ja-JP",
-        "tmdbId": 1567605
+        "cover": "https://image.tmdb.org/t/p/w200/8TEs6twIANAc2qiU8m17JO8Ujcx.jpg",
+        "link": "https://www.themoviedb.org/movie/129?language=ja-JP",
+        "tmdbId": 129
+      },
+      {
+        "title": "ギャラリスト",
+        "director": "キャシー・ヤン",
+        "year": "2026",
+        "why": "TMDbにあらすじの登録がありませんでした。",
+        "time": "short",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+        "link": "https://www.themoviedb.org/movie/1379537?language=ja-JP",
+        "tmdbId": 1379537
       }
     ],
     "fun": [
       {
-        "title": "サンタクロースと魔法の袋",
-        "director": "アダム・シャンクマン",
-        "year": "2026",
-        "why": "はみ出し者のエルフがサンタのシンボルである魔法の赤い袋を腹いせに盗み出し、クリスマスは大ピンチ。１年で最も大事な夜が間近に迫る中、サンタが助けを求めたのは悪い子リストの常連だった泥…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/bPDqLhgrv9FEMEAVALF4lfPKePs.jpg",
-        "link": "https://www.themoviedb.org/movie/1137888?language=ja-JP",
-        "tmdbId": 1137888
-      },
-      {
         "title": "ホーム・アローン",
         "director": "クリス・コロンバス",
         "year": "1990",
@@ -774,48 +763,59 @@
         "tmdbId": 771
       },
       {
-        "title": "リリスとシンデレラのおとぎの王国",
-        "director": "Alyce Tzue",
-        "year": "2026",
-        "why": "シンデレラの\"意地悪\"な義姉リリスがフェアリーゴッドマザーの杖を盗んで、誰もがよく知るあの物語を根底から覆す! チャーミングで型破りなアクションコメディ。",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-        "link": "https://www.themoviedb.org/movie/1595124?language=ja-JP",
-        "tmdbId": 1595124
-      },
-      {
-        "title": "ミート・ザ・ペアレンツ フィアンセの襲来",
-        "director": "John Hamburg",
+        "title": "Wildwood",
+        "director": "トラヴィス・ナイト",
         "year": "2026",
         "why": "TMDbにあらすじの登録がありませんでした。",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-        "link": "https://www.themoviedb.org/movie/1400336?language=ja-JP",
-        "tmdbId": 1400336
+        "cover": "https://image.tmdb.org/t/p/w200/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+        "link": "https://www.themoviedb.org/movie/791523?language=ja-JP",
+        "tmdbId": 791523
       },
       {
-        "title": "ガーディングスター",
-        "director": "エリザベス・アレン・ローゼンバウム",
+        "title": "サンタクロースと魔法の袋",
+        "director": "アダム・シャンクマン",
         "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
+        "why": "はみ出し者のエルフがサンタのシンボルである魔法の赤い袋を腹いせに盗み出し、クリスマスは大ピンチ。１年で最も大事な夜が間近に迫る中、サンタが助けを求めたのは悪い子リストの常連だった泥…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
-        "link": "https://www.themoviedb.org/movie/1551025?language=ja-JP",
-        "tmdbId": 1551025
+        "cover": "https://image.tmdb.org/t/p/w200/bPDqLhgrv9FEMEAVALF4lfPKePs.jpg",
+        "link": "https://www.themoviedb.org/movie/1137888?language=ja-JP",
+        "tmdbId": 1137888
       },
       {
-        "title": "クリスマス・キャロル／3人のゴーストたち",
-        "director": "タイ・ウェスト",
+        "title": "プロジェクト・ヘイル・メアリー",
+        "director": "フィル・ロード",
         "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
+        "why": "未知の原因によって太陽エネルギーが奪われる異常事態が発生。このままでは地球の気温は低下し、全生命は滅亡する。 この絶望的な危機を救う鍵が、11.9光年先の宇宙にあると突き止めた人類…",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/laVssxUceGPReVeLM6GVVDwXBF3.jpg",
+        "link": "https://www.themoviedb.org/movie/687163?language=ja-JP",
+        "tmdbId": 687163
+      },
+      {
+        "title": "ビリーと魔法のはじまり",
+        "director": "ジェイソン・ハンド",
+        "year": "2026",
+        "why": "ディズニー長編アニメーション作品としては初となる、ディズニーヒロイン史上初の“現代の女子高校生”が主人公の＜ビリー＞による全く新しい魔法の物語。 型破りな性格で学校でも周囲になじめ…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/zy5CBj2ZHOqPWCW124oE4a74dZE.jpg",
-        "link": "https://www.themoviedb.org/movie/1567605?language=ja-JP",
-        "tmdbId": 1567605
+        "cover": "https://image.tmdb.org/t/p/w200/5PiV9NozyoHQEfedlic1qIeXiMH.jpg",
+        "link": "https://www.themoviedb.org/movie/1538497?language=ja-JP",
+        "tmdbId": 1538497
+      },
+      {
+        "title": "千と千尋の神隠し",
+        "director": "宮崎駿",
+        "year": "2001",
+        "why": "両親と共に引越し先の新しい家へ向かう10歳の少女、千尋。しかし彼女はこれから始まる新しい生活に大きな不安を感じていた。やがて千尋たちの乗る車はいつの間にか“不思議の町”へと迷い込ん…",
+        "time": "medium",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/8TEs6twIANAc2qiU8m17JO8Ujcx.jpg",
+        "link": "https://www.themoviedb.org/movie/129?language=ja-JP",
+        "tmdbId": 129
       }
     ]
   }
