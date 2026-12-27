@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-27",
   "source": "TMDb popularity ranking (auto-generated)",
   "categories": {
     "anxiety": [
@@ -15,17 +15,6 @@
         "tmdbId": 1170608
       },
       {
-        "title": "アイ・プレイ・ロッキー 伝説のはじまり",
-        "director": "ピーター・ファレリー",
-        "year": "2026",
-        "why": "若き俳優シルベスター・スタローンは、夢を諦めきれずに極貧生活を送っていた。全財産は100ドルで、愛犬すら手放さざるを得ない状況の中、彼はたった3日半で『ロッキー』の脚本を書き上げる…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/kK0Et9gt1MSKQiYhKEHsSWMXc7M.jpg",
-        "link": "https://www.themoviedb.org/movie/1286656?language=ja-JP",
-        "tmdbId": 1286656
-      },
-      {
         "title": "インターステラー",
         "director": "クリストファー・ノーラン",
         "year": "2014",
@@ -48,26 +37,37 @@
         "tmdbId": 872585
       },
       {
-        "title": "張り子の虎",
-        "director": "ジェームズ・グレイ",
+        "title": "アイ・プレイ・ロッキー 伝説のはじまり",
+        "director": "ピーター・ファレリー",
         "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
+        "why": "若き俳優シルベスター・スタローンは、夢を諦めきれずに極貧生活を送っていた。全財産は100ドルで、愛犬すら手放さざるを得ない状況の中、彼はたった3日半で『ロッキー』の脚本を書き上げる…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-        "link": "https://www.themoviedb.org/movie/1381273?language=ja-JP",
-        "tmdbId": 1381273
+        "cover": "https://image.tmdb.org/t/p/w200/kK0Et9gt1MSKQiYhKEHsSWMXc7M.jpg",
+        "link": "https://www.themoviedb.org/movie/1286656?language=ja-JP",
+        "tmdbId": 1286656
       },
       {
-        "title": "ショーシャンクの空に",
-        "director": "Frank Darabont",
-        "year": "1994",
-        "why": "妻とその愛人を射殺したかどでショーシャンク刑務所送りとなった銀行家アンディ。初めは戸惑っていたが、やがて彼は自ら持つ不思議な魅力ですさんだ受刑者達の心を掴んでゆく。そして20年の歳…",
-        "time": "long",
+        "title": "ファイト・クラブ",
+        "director": "デヴィッド・フィンチャー",
+        "year": "1999",
+        "why": "心の中に問題を抱えるエグゼクティブ青年ジャックはタイラーと名乗る男と知り合う。ふとしたことからタイラーとジャックが殴り合いを始めると、そこには多くの見物人が。その後、タイラーは酒場…",
+        "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/xQY1yhixcSSfKRhdlhzwN8Mra6q.jpg",
-        "link": "https://www.themoviedb.org/movie/278?language=ja-JP",
-        "tmdbId": 278
+        "cover": "https://image.tmdb.org/t/p/w200/ruX5PYzh35rv8yUVBW2OlaSRnPD.jpg",
+        "link": "https://www.themoviedb.org/movie/550?language=ja-JP",
+        "tmdbId": 550
+      },
+      {
+        "title": "クラブ・キッド",
+        "director": "ジョーダン・ファーストマン",
+        "year": "2026",
+        "why": "ニューヨークのクラブシーンで自由奔放な生活を送るピーターは、10年前に一度だけ関係を持った女性との間に10歳の息子アーロがいることを知る。母親を亡くしたアーロとの共同生活を通じて、…",
+        "time": "medium",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+        "link": "https://www.themoviedb.org/movie/1585239?language=ja-JP",
+        "tmdbId": 1585239
       }
     ],
     "sadness": [
@@ -83,17 +83,6 @@
         "tmdbId": 1170608
       },
       {
-        "title": "アイ・プレイ・ロッキー 伝説のはじまり",
-        "director": "ピーター・ファレリー",
-        "year": "2026",
-        "why": "若き俳優シルベスター・スタローンは、夢を諦めきれずに極貧生活を送っていた。全財産は100ドルで、愛犬すら手放さざるを得ない状況の中、彼はたった3日半で『ロッキー』の脚本を書き上げる…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/kK0Et9gt1MSKQiYhKEHsSWMXc7M.jpg",
-        "link": "https://www.themoviedb.org/movie/1286656?language=ja-JP",
-        "tmdbId": 1286656
-      },
-      {
         "title": "インターステラー",
         "director": "クリストファー・ノーラン",
         "year": "2014",
@@ -116,26 +105,37 @@
         "tmdbId": 872585
       },
       {
-        "title": "張り子の虎",
-        "director": "ジェームズ・グレイ",
+        "title": "アイ・プレイ・ロッキー 伝説のはじまり",
+        "director": "ピーター・ファレリー",
         "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
+        "why": "若き俳優シルベスター・スタローンは、夢を諦めきれずに極貧生活を送っていた。全財産は100ドルで、愛犬すら手放さざるを得ない状況の中、彼はたった3日半で『ロッキー』の脚本を書き上げる…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-        "link": "https://www.themoviedb.org/movie/1381273?language=ja-JP",
-        "tmdbId": 1381273
+        "cover": "https://image.tmdb.org/t/p/w200/kK0Et9gt1MSKQiYhKEHsSWMXc7M.jpg",
+        "link": "https://www.themoviedb.org/movie/1286656?language=ja-JP",
+        "tmdbId": 1286656
       },
       {
-        "title": "ショーシャンクの空に",
-        "director": "Frank Darabont",
-        "year": "1994",
-        "why": "妻とその愛人を射殺したかどでショーシャンク刑務所送りとなった銀行家アンディ。初めは戸惑っていたが、やがて彼は自ら持つ不思議な魅力ですさんだ受刑者達の心を掴んでゆく。そして20年の歳…",
-        "time": "long",
+        "title": "ファイト・クラブ",
+        "director": "デヴィッド・フィンチャー",
+        "year": "1999",
+        "why": "心の中に問題を抱えるエグゼクティブ青年ジャックはタイラーと名乗る男と知り合う。ふとしたことからタイラーとジャックが殴り合いを始めると、そこには多くの見物人が。その後、タイラーは酒場…",
+        "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/xQY1yhixcSSfKRhdlhzwN8Mra6q.jpg",
-        "link": "https://www.themoviedb.org/movie/278?language=ja-JP",
-        "tmdbId": 278
+        "cover": "https://image.tmdb.org/t/p/w200/ruX5PYzh35rv8yUVBW2OlaSRnPD.jpg",
+        "link": "https://www.themoviedb.org/movie/550?language=ja-JP",
+        "tmdbId": 550
+      },
+      {
+        "title": "クラブ・キッド",
+        "director": "ジョーダン・ファーストマン",
+        "year": "2026",
+        "why": "ニューヨークのクラブシーンで自由奔放な生活を送るピーターは、10年前に一度だけ関係を持った女性との間に10歳の息子アーロがいることを知る。母親を亡くしたアーロとの共同生活を通じて、…",
+        "time": "medium",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+        "link": "https://www.themoviedb.org/movie/1585239?language=ja-JP",
+        "tmdbId": 1585239
       }
     ],
     "tired": [
@@ -162,15 +162,15 @@
         "tmdbId": 771
       },
       {
-        "title": "アイ・プレイ・ロッキー 伝説のはじまり",
-        "director": "ピーター・ファレリー",
-        "year": "2026",
-        "why": "若き俳優シルベスター・スタローンは、夢を諦めきれずに極貧生活を送っていた。全財産は100ドルで、愛犬すら手放さざるを得ない状況の中、彼はたった3日半で『ロッキー』の脚本を書き上げる…",
+        "title": "ホーム・アローン2",
+        "director": "クリス・コロンバス",
+        "year": "1992",
+        "why": "クリスマス休暇を常夏のフロリダで過ごそうと空港にやってきたマカリスター一家。ところが、なぜかケビンだけが間違えてニューヨーク行きの飛行機に乗ってしまい、またまた彼はひとりぼっちに。…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/kK0Et9gt1MSKQiYhKEHsSWMXc7M.jpg",
-        "link": "https://www.themoviedb.org/movie/1286656?language=ja-JP",
-        "tmdbId": 1286656
+        "cover": "https://image.tmdb.org/t/p/w200/amRQ6OmVewMqhFhYeXbNv13K2Nn.jpg",
+        "link": "https://www.themoviedb.org/movie/772?language=ja-JP",
+        "tmdbId": 772
       },
       {
         "title": "インターステラー",
@@ -195,15 +195,15 @@
         "tmdbId": 872585
       },
       {
-        "title": "張り子の虎",
-        "director": "ジェームズ・グレイ",
+        "title": "アイ・プレイ・ロッキー 伝説のはじまり",
+        "director": "ピーター・ファレリー",
         "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
+        "why": "若き俳優シルベスター・スタローンは、夢を諦めきれずに極貧生活を送っていた。全財産は100ドルで、愛犬すら手放さざるを得ない状況の中、彼はたった3日半で『ロッキー』の脚本を書き上げる…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-        "link": "https://www.themoviedb.org/movie/1381273?language=ja-JP",
-        "tmdbId": 1381273
+        "cover": "https://image.tmdb.org/t/p/w200/kK0Et9gt1MSKQiYhKEHsSWMXc7M.jpg",
+        "link": "https://www.themoviedb.org/movie/1286656?language=ja-JP",
+        "tmdbId": 1286656
       }
     ],
     "loneliness": [
@@ -219,17 +219,6 @@
         "tmdbId": 1170608
       },
       {
-        "title": "アイ・プレイ・ロッキー 伝説のはじまり",
-        "director": "ピーター・ファレリー",
-        "year": "2026",
-        "why": "若き俳優シルベスター・スタローンは、夢を諦めきれずに極貧生活を送っていた。全財産は100ドルで、愛犬すら手放さざるを得ない状況の中、彼はたった3日半で『ロッキー』の脚本を書き上げる…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/kK0Et9gt1MSKQiYhKEHsSWMXc7M.jpg",
-        "link": "https://www.themoviedb.org/movie/1286656?language=ja-JP",
-        "tmdbId": 1286656
-      },
-      {
         "title": "インターステラー",
         "director": "クリストファー・ノーラン",
         "year": "2014",
@@ -252,29 +241,73 @@
         "tmdbId": 872585
       },
       {
-        "title": "張り子の虎",
-        "director": "ジェームズ・グレイ",
+        "title": "アイ・プレイ・ロッキー 伝説のはじまり",
+        "director": "ピーター・ファレリー",
         "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
+        "why": "若き俳優シルベスター・スタローンは、夢を諦めきれずに極貧生活を送っていた。全財産は100ドルで、愛犬すら手放さざるを得ない状況の中、彼はたった3日半で『ロッキー』の脚本を書き上げる…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-        "link": "https://www.themoviedb.org/movie/1381273?language=ja-JP",
-        "tmdbId": 1381273
+        "cover": "https://image.tmdb.org/t/p/w200/kK0Et9gt1MSKQiYhKEHsSWMXc7M.jpg",
+        "link": "https://www.themoviedb.org/movie/1286656?language=ja-JP",
+        "tmdbId": 1286656
       },
       {
-        "title": "ショーシャンクの空に",
-        "director": "Frank Darabont",
-        "year": "1994",
-        "why": "妻とその愛人を射殺したかどでショーシャンク刑務所送りとなった銀行家アンディ。初めは戸惑っていたが、やがて彼は自ら持つ不思議な魅力ですさんだ受刑者達の心を掴んでゆく。そして20年の歳…",
-        "time": "long",
+        "title": "ファイト・クラブ",
+        "director": "デヴィッド・フィンチャー",
+        "year": "1999",
+        "why": "心の中に問題を抱えるエグゼクティブ青年ジャックはタイラーと名乗る男と知り合う。ふとしたことからタイラーとジャックが殴り合いを始めると、そこには多くの見物人が。その後、タイラーは酒場…",
+        "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/xQY1yhixcSSfKRhdlhzwN8Mra6q.jpg",
-        "link": "https://www.themoviedb.org/movie/278?language=ja-JP",
-        "tmdbId": 278
+        "cover": "https://image.tmdb.org/t/p/w200/ruX5PYzh35rv8yUVBW2OlaSRnPD.jpg",
+        "link": "https://www.themoviedb.org/movie/550?language=ja-JP",
+        "tmdbId": 550
+      },
+      {
+        "title": "クラブ・キッド",
+        "director": "ジョーダン・ファーストマン",
+        "year": "2026",
+        "why": "ニューヨークのクラブシーンで自由奔放な生活を送るピーターは、10年前に一度だけ関係を持った女性との間に10歳の息子アーロがいることを知る。母親を亡くしたアーロとの共同生活を通じて、…",
+        "time": "medium",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+        "link": "https://www.themoviedb.org/movie/1585239?language=ja-JP",
+        "tmdbId": 1585239
       }
     ],
     "anger": [
+      {
+        "title": "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース",
+        "director": "デヴィッド・フィンチャー",
+        "year": "2026",
+        "why": "舞台は1977年のロサンゼルス。『ワンス・アポン・ア・タイム・イン・ハリウッド』から約8年後、クリフ・ブースはスタントマンを引退し、映画館のスタッフやバーテンダーとして働きながら、…",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/gEqfmochcRmyDQFThatTKQfH9GT.jpg",
+        "link": "https://www.themoviedb.org/movie/1457866?language=ja-JP",
+        "tmdbId": 1457866
+      },
+      {
+        "title": "レイ・ガン",
+        "director": "ブラッド・バード",
+        "year": "2026",
+        "why": "レトロフューチャー的な都市メトロピアを舞台に、私立探偵のレイモンド・ガンは、エイリアン、殺人事件、そしてマルチメディアスターのヴィーナス・ノヴァが絡んだある事件に巻き込まれていく。",
+        "time": "medium",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/15UtuuALdJ2Oo2Y7Ke2xwu78QJu.jpg",
+        "link": "https://www.themoviedb.org/movie/940009?language=ja-JP",
+        "tmdbId": 940009
+      },
+      {
+        "title": "幽霊兵士",
+        "director": "William Eubank",
+        "year": "2026",
+        "why": "TMDbにあらすじの登録がありませんでした。",
+        "time": "short",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+        "link": "https://www.themoviedb.org/movie/1562642?language=ja-JP",
+        "tmdbId": 1562642
+      },
       {
         "title": "プロクシーズ",
         "director": "オリオル・パウロ",
@@ -285,28 +318,6 @@
         "cover": "https://image.tmdb.org/t/p/w200/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
         "link": "https://www.themoviedb.org/movie/1623160?language=ja-JP",
         "tmdbId": 1623160
-      },
-      {
-        "title": "レイ・ガン",
-        "director": "ブラッド・バード",
-        "year": "2026",
-        "why": "1939年から分岐したレトロフューチャーな未来都市メトロピアを舞台に、人間と宇宙人が共存する世界で、最後の人間探偵レイモンド・ガンが人気スターのヴィーナス・ノヴァの素行調査を依頼さ…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/15UtuuALdJ2Oo2Y7Ke2xwu78QJu.jpg",
-        "link": "https://www.themoviedb.org/movie/940009?language=ja-JP",
-        "tmdbId": 940009
-      },
-      {
-        "title": "クレイフェイス",
-        "director": "ジェームズ・ワトキンス",
-        "year": "2026",
-        "why": "ゴッサムの路地裏で育った少年から、ハリウッドの主演俳優へ。瞬く間にスターの座へ駆け上がったマット・ヘイゲンだったが、地元の犯罪組織のボスによって顔を無残に損なわれ、その輝かしいキャ…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/6ttcIVdQbS6esi5wPEUuVKQN8SX.jpg",
-        "link": "https://www.themoviedb.org/movie/1400940?language=ja-JP",
-        "tmdbId": 1400940
       },
       {
         "title": "ウォー・オブ・ザ・ワールド",
@@ -329,17 +340,6 @@
         "cover": "https://image.tmdb.org/t/p/w200/qzb0slJerd5bQgJxteJ5oAmfp09.jpg",
         "link": "https://www.themoviedb.org/movie/27205?language=ja-JP",
         "tmdbId": 27205
-      },
-      {
-        "title": "張り子の虎",
-        "director": "ジェームズ・グレイ",
-        "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-        "link": "https://www.themoviedb.org/movie/1381273?language=ja-JP",
-        "tmdbId": 1381273
       }
     ],
     "stagnation": [
@@ -353,17 +353,6 @@
         "cover": "https://image.tmdb.org/t/p/w200/1MQA1Wg2dK7KmvsM5UOXXdMqrDd.jpg",
         "link": "https://www.themoviedb.org/movie/1170608?language=ja-JP",
         "tmdbId": 1170608
-      },
-      {
-        "title": "アイ・プレイ・ロッキー 伝説のはじまり",
-        "director": "ピーター・ファレリー",
-        "year": "2026",
-        "why": "若き俳優シルベスター・スタローンは、夢を諦めきれずに極貧生活を送っていた。全財産は100ドルで、愛犬すら手放さざるを得ない状況の中、彼はたった3日半で『ロッキー』の脚本を書き上げる…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/kK0Et9gt1MSKQiYhKEHsSWMXc7M.jpg",
-        "link": "https://www.themoviedb.org/movie/1286656?language=ja-JP",
-        "tmdbId": 1286656
       },
       {
         "title": "インターステラー",
@@ -388,26 +377,37 @@
         "tmdbId": 872585
       },
       {
-        "title": "張り子の虎",
-        "director": "ジェームズ・グレイ",
+        "title": "アイ・プレイ・ロッキー 伝説のはじまり",
+        "director": "ピーター・ファレリー",
         "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
+        "why": "若き俳優シルベスター・スタローンは、夢を諦めきれずに極貧生活を送っていた。全財産は100ドルで、愛犬すら手放さざるを得ない状況の中、彼はたった3日半で『ロッキー』の脚本を書き上げる…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-        "link": "https://www.themoviedb.org/movie/1381273?language=ja-JP",
-        "tmdbId": 1381273
+        "cover": "https://image.tmdb.org/t/p/w200/kK0Et9gt1MSKQiYhKEHsSWMXc7M.jpg",
+        "link": "https://www.themoviedb.org/movie/1286656?language=ja-JP",
+        "tmdbId": 1286656
       },
       {
-        "title": "ショーシャンクの空に",
-        "director": "Frank Darabont",
-        "year": "1994",
-        "why": "妻とその愛人を射殺したかどでショーシャンク刑務所送りとなった銀行家アンディ。初めは戸惑っていたが、やがて彼は自ら持つ不思議な魅力ですさんだ受刑者達の心を掴んでゆく。そして20年の歳…",
-        "time": "long",
+        "title": "ファイト・クラブ",
+        "director": "デヴィッド・フィンチャー",
+        "year": "1999",
+        "why": "心の中に問題を抱えるエグゼクティブ青年ジャックはタイラーと名乗る男と知り合う。ふとしたことからタイラーとジャックが殴り合いを始めると、そこには多くの見物人が。その後、タイラーは酒場…",
+        "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/xQY1yhixcSSfKRhdlhzwN8Mra6q.jpg",
-        "link": "https://www.themoviedb.org/movie/278?language=ja-JP",
-        "tmdbId": 278
+        "cover": "https://image.tmdb.org/t/p/w200/ruX5PYzh35rv8yUVBW2OlaSRnPD.jpg",
+        "link": "https://www.themoviedb.org/movie/550?language=ja-JP",
+        "tmdbId": 550
+      },
+      {
+        "title": "クラブ・キッド",
+        "director": "ジョーダン・ファーストマン",
+        "year": "2026",
+        "why": "ニューヨークのクラブシーンで自由奔放な生活を送るピーターは、10年前に一度だけ関係を持った女性との間に10歳の息子アーロがいることを知る。母親を亡くしたアーロとの共同生活を通じて、…",
+        "time": "medium",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+        "link": "https://www.themoviedb.org/movie/1585239?language=ja-JP",
+        "tmdbId": 1585239
       }
     ],
     "adventure": [
@@ -421,6 +421,17 @@
         "cover": "https://image.tmdb.org/t/p/w200/sayTzWRvCFtDh9UzYMN0vLeXINF.jpg",
         "link": "https://www.themoviedb.org/movie/1003596?language=ja-JP",
         "tmdbId": 1003596
+      },
+      {
+        "title": "デューン 砂の惑星PART3",
+        "director": "ドゥニ・ヴィルヌーヴ",
+        "year": "2026",
+        "why": "帝国を掌握してから20年近くが経過した今、ポール・アトレイデスは冷酷な皇帝となっていた。かつての同盟者たちが姿を現し、恐るべき新たな脅威が台頭する中、彼は自らの統治がもたらした結果…",
+        "time": "long",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/1MQA1Wg2dK7KmvsM5UOXXdMqrDd.jpg",
+        "link": "https://www.themoviedb.org/movie/1170608?language=ja-JP",
+        "tmdbId": 1170608
       },
       {
         "title": "スパイダーマン：ブランド・ニュー・デイ",
@@ -445,15 +456,15 @@
         "tmdbId": 1368337
       },
       {
-        "title": "ハンガー・ゲーム：サンライズ・オブ・リーピング",
-        "director": "フランシス・ローレンス",
+        "title": "幽霊兵士",
+        "director": "William Eubank",
         "year": "2026",
         "why": "TMDbにあらすじの登録がありませんでした。",
-        "time": "long",
+        "time": "short",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-        "link": "https://www.themoviedb.org/movie/1300968?language=ja-JP",
-        "tmdbId": 1300968
+        "cover": "https://image.tmdb.org/t/p/w200/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+        "link": "https://www.themoviedb.org/movie/1562642?language=ja-JP",
+        "tmdbId": 1562642
       },
       {
         "title": "デューン 砂の惑星PART2",
@@ -465,17 +476,6 @@
         "cover": "https://image.tmdb.org/t/p/w200/uKaLrrf2pjunXroqHFO80Bzg8jx.jpg",
         "link": "https://www.themoviedb.org/movie/693134?language=ja-JP",
         "tmdbId": 693134
-      },
-      {
-        "title": "DUNE／デューン 砂の惑星",
-        "director": "ドゥニ・ヴィルヌーヴ",
-        "year": "2021",
-        "why": "アトレイデス家の後継者、ポール。彼には”未来が視える”能力があった。  宇宙帝国の皇帝からの命令で、その惑星を制する者が全宇宙を制すると言われる、  過酷な《砂の惑星デューン》へと…",
-        "time": "long",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/8dPdQus8I1e9TBdAy0lDMT2hazr.jpg",
-        "link": "https://www.themoviedb.org/movie/438631?language=ja-JP",
-        "tmdbId": 438631
       }
     ],
     "calm": [
@@ -502,15 +502,15 @@
         "tmdbId": 771
       },
       {
-        "title": "アイ・プレイ・ロッキー 伝説のはじまり",
-        "director": "ピーター・ファレリー",
-        "year": "2026",
-        "why": "若き俳優シルベスター・スタローンは、夢を諦めきれずに極貧生活を送っていた。全財産は100ドルで、愛犬すら手放さざるを得ない状況の中、彼はたった3日半で『ロッキー』の脚本を書き上げる…",
+        "title": "ホーム・アローン2",
+        "director": "クリス・コロンバス",
+        "year": "1992",
+        "why": "クリスマス休暇を常夏のフロリダで過ごそうと空港にやってきたマカリスター一家。ところが、なぜかケビンだけが間違えてニューヨーク行きの飛行機に乗ってしまい、またまた彼はひとりぼっちに。…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/kK0Et9gt1MSKQiYhKEHsSWMXc7M.jpg",
-        "link": "https://www.themoviedb.org/movie/1286656?language=ja-JP",
-        "tmdbId": 1286656
+        "cover": "https://image.tmdb.org/t/p/w200/amRQ6OmVewMqhFhYeXbNv13K2Nn.jpg",
+        "link": "https://www.themoviedb.org/movie/772?language=ja-JP",
+        "tmdbId": 772
       },
       {
         "title": "インターステラー",
@@ -535,15 +535,15 @@
         "tmdbId": 872585
       },
       {
-        "title": "張り子の虎",
-        "director": "ジェームズ・グレイ",
+        "title": "アイ・プレイ・ロッキー 伝説のはじまり",
+        "director": "ピーター・ファレリー",
         "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
+        "why": "若き俳優シルベスター・スタローンは、夢を諦めきれずに極貧生活を送っていた。全財産は100ドルで、愛犬すら手放さざるを得ない状況の中、彼はたった3日半で『ロッキー』の脚本を書き上げる…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-        "link": "https://www.themoviedb.org/movie/1381273?language=ja-JP",
-        "tmdbId": 1381273
+        "cover": "https://image.tmdb.org/t/p/w200/kK0Et9gt1MSKQiYhKEHsSWMXc7M.jpg",
+        "link": "https://www.themoviedb.org/movie/1286656?language=ja-JP",
+        "tmdbId": 1286656
       }
     ],
     "confusion": [
@@ -559,6 +559,17 @@
         "tmdbId": 1170608
       },
       {
+        "title": "レイ・ガン",
+        "director": "ブラッド・バード",
+        "year": "2026",
+        "why": "レトロフューチャー的な都市メトロピアを舞台に、私立探偵のレイモンド・ガンは、エイリアン、殺人事件、そしてマルチメディアスターのヴィーナス・ノヴァが絡んだある事件に巻き込まれていく。",
+        "time": "medium",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/15UtuuALdJ2Oo2Y7Ke2xwu78QJu.jpg",
+        "link": "https://www.themoviedb.org/movie/940009?language=ja-JP",
+        "tmdbId": 940009
+      },
+      {
         "title": "プロクシーズ",
         "director": "オリオル・パウロ",
         "year": "2026",
@@ -568,28 +579,6 @@
         "cover": "https://image.tmdb.org/t/p/w200/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
         "link": "https://www.themoviedb.org/movie/1623160?language=ja-JP",
         "tmdbId": 1623160
-      },
-      {
-        "title": "レイ・ガン",
-        "director": "ブラッド・バード",
-        "year": "2026",
-        "why": "1939年から分岐したレトロフューチャーな未来都市メトロピアを舞台に、人間と宇宙人が共存する世界で、最後の人間探偵レイモンド・ガンが人気スターのヴィーナス・ノヴァの素行調査を依頼さ…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/15UtuuALdJ2Oo2Y7Ke2xwu78QJu.jpg",
-        "link": "https://www.themoviedb.org/movie/940009?language=ja-JP",
-        "tmdbId": 940009
-      },
-      {
-        "title": "アイ・プレイ・ロッキー 伝説のはじまり",
-        "director": "ピーター・ファレリー",
-        "year": "2026",
-        "why": "若き俳優シルベスター・スタローンは、夢を諦めきれずに極貧生活を送っていた。全財産は100ドルで、愛犬すら手放さざるを得ない状況の中、彼はたった3日半で『ロッキー』の脚本を書き上げる…",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/kK0Et9gt1MSKQiYhKEHsSWMXc7M.jpg",
-        "link": "https://www.themoviedb.org/movie/1286656?language=ja-JP",
-        "tmdbId": 1286656
       },
       {
         "title": "インターステラー",
@@ -612,6 +601,17 @@
         "cover": "https://image.tmdb.org/t/p/w200/stEuHtfsjd7MYJcVzuAjVyvsXcj.jpg",
         "link": "https://www.themoviedb.org/movie/872585?language=ja-JP",
         "tmdbId": 872585
+      },
+      {
+        "title": "アイ・プレイ・ロッキー 伝説のはじまり",
+        "director": "ピーター・ファレリー",
+        "year": "2026",
+        "why": "若き俳優シルベスター・スタローンは、夢を諦めきれずに極貧生活を送っていた。全財産は100ドルで、愛犬すら手放さざるを得ない状況の中、彼はたった3日半で『ロッキー』の脚本を書き上げる…",
+        "time": "medium",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/kK0Et9gt1MSKQiYhKEHsSWMXc7M.jpg",
+        "link": "https://www.themoviedb.org/movie/1286656?language=ja-JP",
+        "tmdbId": 1286656
       }
     ],
     "gratitude": [
@@ -638,15 +638,15 @@
         "tmdbId": 771
       },
       {
-        "title": "アイ・プレイ・ロッキー 伝説のはじまり",
-        "director": "ピーター・ファレリー",
-        "year": "2026",
-        "why": "若き俳優シルベスター・スタローンは、夢を諦めきれずに極貧生活を送っていた。全財産は100ドルで、愛犬すら手放さざるを得ない状況の中、彼はたった3日半で『ロッキー』の脚本を書き上げる…",
+        "title": "ホーム・アローン2",
+        "director": "クリス・コロンバス",
+        "year": "1992",
+        "why": "クリスマス休暇を常夏のフロリダで過ごそうと空港にやってきたマカリスター一家。ところが、なぜかケビンだけが間違えてニューヨーク行きの飛行機に乗ってしまい、またまた彼はひとりぼっちに。…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/kK0Et9gt1MSKQiYhKEHsSWMXc7M.jpg",
-        "link": "https://www.themoviedb.org/movie/1286656?language=ja-JP",
-        "tmdbId": 1286656
+        "cover": "https://image.tmdb.org/t/p/w200/amRQ6OmVewMqhFhYeXbNv13K2Nn.jpg",
+        "link": "https://www.themoviedb.org/movie/772?language=ja-JP",
+        "tmdbId": 772
       },
       {
         "title": "インターステラー",
@@ -671,28 +671,28 @@
         "tmdbId": 872585
       },
       {
-        "title": "張り子の虎",
-        "director": "ジェームズ・グレイ",
+        "title": "アイ・プレイ・ロッキー 伝説のはじまり",
+        "director": "ピーター・ファレリー",
         "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
+        "why": "若き俳優シルベスター・スタローンは、夢を諦めきれずに極貧生活を送っていた。全財産は100ドルで、愛犬すら手放さざるを得ない状況の中、彼はたった3日半で『ロッキー』の脚本を書き上げる…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-        "link": "https://www.themoviedb.org/movie/1381273?language=ja-JP",
-        "tmdbId": 1381273
+        "cover": "https://image.tmdb.org/t/p/w200/kK0Et9gt1MSKQiYhKEHsSWMXc7M.jpg",
+        "link": "https://www.themoviedb.org/movie/1286656?language=ja-JP",
+        "tmdbId": 1286656
       }
     ],
     "joy": [
       {
-        "title": "バッド・デイ",
-        "director": "Jake Szymanski",
+        "title": "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース",
+        "director": "デヴィッド・フィンチャー",
         "year": "2026",
-        "why": "トラブルが次々と巻き起こる人生最悪の一日に見舞われたシングルマザーのジョイが、娘と交わしたささやかな約束を守るために大奮闘! キャメロン・ディアス主演のコメディ。",
-        "time": "medium",
+        "why": "舞台は1977年のロサンゼルス。『ワンス・アポン・ア・タイム・イン・ハリウッド』から約8年後、クリフ・ブースはスタントマンを引退し、映画館のスタッフやバーテンダーとして働きながら、…",
+        "time": "long",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-        "link": "https://www.themoviedb.org/movie/1515392?language=ja-JP",
-        "tmdbId": 1515392
+        "cover": "https://image.tmdb.org/t/p/w200/gEqfmochcRmyDQFThatTKQfH9GT.jpg",
+        "link": "https://www.themoviedb.org/movie/1457866?language=ja-JP",
+        "tmdbId": 1457866
       },
       {
         "title": "ホーム・アローン",
@@ -717,15 +717,15 @@
         "tmdbId": 687163
       },
       {
-        "title": "サンタクロースと魔法の袋",
-        "director": "アダム・シャンクマン",
-        "year": "2026",
-        "why": "はみ出し者のエルフがサンタのシンボルである魔法の赤い袋を腹いせに盗み出し、クリスマスは大ピンチ。１年で最も大事な夜が間近に迫る中、サンタが助けを求めたのは悪い子リストの常連だった泥…",
+        "title": "ホーム・アローン2",
+        "director": "クリス・コロンバス",
+        "year": "1992",
+        "why": "クリスマス休暇を常夏のフロリダで過ごそうと空港にやってきたマカリスター一家。ところが、なぜかケビンだけが間違えてニューヨーク行きの飛行機に乗ってしまい、またまた彼はひとりぼっちに。…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/bPDqLhgrv9FEMEAVALF4lfPKePs.jpg",
-        "link": "https://www.themoviedb.org/movie/1137888?language=ja-JP",
-        "tmdbId": 1137888
+        "cover": "https://image.tmdb.org/t/p/w200/amRQ6OmVewMqhFhYeXbNv13K2Nn.jpg",
+        "link": "https://www.themoviedb.org/movie/772?language=ja-JP",
+        "tmdbId": 772
       },
       {
         "title": "クリスマス・キャロル／3人のゴーストたち",
@@ -739,39 +739,28 @@
         "tmdbId": 1567605
       },
       {
-        "title": "千と千尋の神隠し",
-        "director": "宮崎駿",
-        "year": "2001",
-        "why": "両親と共に引越し先の新しい家へ向かう10歳の少女、千尋。しかし彼女はこれから始まる新しい生活に大きな不安を感じていた。やがて千尋たちの乗る車はいつの間にか“不思議の町”へと迷い込ん…",
+        "title": "Wildwood",
+        "director": "トラヴィス・ナイト",
+        "year": "2026",
+        "why": "TMDbにあらすじの登録がありませんでした。",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/8TEs6twIANAc2qiU8m17JO8Ujcx.jpg",
-        "link": "https://www.themoviedb.org/movie/129?language=ja-JP",
-        "tmdbId": 129
+        "cover": "https://image.tmdb.org/t/p/w200/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+        "link": "https://www.themoviedb.org/movie/791523?language=ja-JP",
+        "tmdbId": 791523
       }
     ],
     "fun": [
       {
-        "title": "レイ・ガン",
-        "director": "ブラッド・バード",
+        "title": "ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース",
+        "director": "デヴィッド・フィンチャー",
         "year": "2026",
-        "why": "1939年から分岐したレトロフューチャーな未来都市メトロピアを舞台に、人間と宇宙人が共存する世界で、最後の人間探偵レイモンド・ガンが人気スターのヴィーナス・ノヴァの素行調査を依頼さ…",
-        "time": "medium",
+        "why": "舞台は1977年のロサンゼルス。『ワンス・アポン・ア・タイム・イン・ハリウッド』から約8年後、クリフ・ブースはスタントマンを引退し、映画館のスタッフやバーテンダーとして働きながら、…",
+        "time": "long",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/15UtuuALdJ2Oo2Y7Ke2xwu78QJu.jpg",
-        "link": "https://www.themoviedb.org/movie/940009?language=ja-JP",
-        "tmdbId": 940009
-      },
-      {
-        "title": "バッド・デイ",
-        "director": "Jake Szymanski",
-        "year": "2026",
-        "why": "トラブルが次々と巻き起こる人生最悪の一日に見舞われたシングルマザーのジョイが、娘と交わしたささやかな約束を守るために大奮闘! キャメロン・ディアス主演のコメディ。",
-        "time": "medium",
-        "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-        "link": "https://www.themoviedb.org/movie/1515392?language=ja-JP",
-        "tmdbId": 1515392
+        "cover": "https://image.tmdb.org/t/p/w200/gEqfmochcRmyDQFThatTKQfH9GT.jpg",
+        "link": "https://www.themoviedb.org/movie/1457866?language=ja-JP",
+        "tmdbId": 1457866
       },
       {
         "title": "ホーム・アローン",
@@ -785,15 +774,15 @@
         "tmdbId": 771
       },
       {
-        "title": "Wildwood",
-        "director": "トラヴィス・ナイト",
+        "title": "レイ・ガン",
+        "director": "ブラッド・バード",
         "year": "2026",
-        "why": "TMDbにあらすじの登録がありませんでした。",
+        "why": "レトロフューチャー的な都市メトロピアを舞台に、私立探偵のレイモンド・ガンは、エイリアン、殺人事件、そしてマルチメディアスターのヴィーナス・ノヴァが絡んだある事件に巻き込まれていく。",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-        "link": "https://www.themoviedb.org/movie/791523?language=ja-JP",
-        "tmdbId": 791523
+        "cover": "https://image.tmdb.org/t/p/w200/15UtuuALdJ2Oo2Y7Ke2xwu78QJu.jpg",
+        "link": "https://www.themoviedb.org/movie/940009?language=ja-JP",
+        "tmdbId": 940009
       },
       {
         "title": "プロジェクト・ヘイル・メアリー",
@@ -807,15 +796,26 @@
         "tmdbId": 687163
       },
       {
-        "title": "サンタクロースと魔法の袋",
-        "director": "アダム・シャンクマン",
-        "year": "2026",
-        "why": "はみ出し者のエルフがサンタのシンボルである魔法の赤い袋を腹いせに盗み出し、クリスマスは大ピンチ。１年で最も大事な夜が間近に迫る中、サンタが助けを求めたのは悪い子リストの常連だった泥…",
+        "title": "ホーム・アローン2",
+        "director": "クリス・コロンバス",
+        "year": "1992",
+        "why": "クリスマス休暇を常夏のフロリダで過ごそうと空港にやってきたマカリスター一家。ところが、なぜかケビンだけが間違えてニューヨーク行きの飛行機に乗ってしまい、またまた彼はひとりぼっちに。…",
         "time": "medium",
         "outcome": null,
-        "cover": "https://image.tmdb.org/t/p/w200/bPDqLhgrv9FEMEAVALF4lfPKePs.jpg",
-        "link": "https://www.themoviedb.org/movie/1137888?language=ja-JP",
-        "tmdbId": 1137888
+        "cover": "https://image.tmdb.org/t/p/w200/amRQ6OmVewMqhFhYeXbNv13K2Nn.jpg",
+        "link": "https://www.themoviedb.org/movie/772?language=ja-JP",
+        "tmdbId": 772
+      },
+      {
+        "title": "クリスマス・キャロル／3人のゴーストたち",
+        "director": "タイ・ウェスト",
+        "year": "2026",
+        "why": "ジョニー・デップ主演によるチャールズ・ディケンズの名作を実写化したゴシックファンタジー。冷徹で金銭至上主義のエベネーザ・スクルージが、クリスマスイブの夜に現れた3人のゴーストととも…",
+        "time": "medium",
+        "outcome": null,
+        "cover": "https://image.tmdb.org/t/p/w200/zy5CBj2ZHOqPWCW124oE4a74dZE.jpg",
+        "link": "https://www.themoviedb.org/movie/1567605?language=ja-JP",
+        "tmdbId": 1567605
       }
     ]
   }
